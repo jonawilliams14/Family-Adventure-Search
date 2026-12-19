@@ -1,21 +1,57 @@
 {
-  "generated_at": "2026-12-11T19:15:30-08:00",
-  "weekend_label": "December 12-13",
-  "weather_summary": "NWS forecasts sunny days and cold mornings. Sunnyvale reaches about 57°F Saturday and 59°F Sunday; San Jose and San Mateo are also in the upper 50s by day. Cold Weather Advisories run 11 PM to 9 AM both nights in the Santa Clara Valley and other Bay Area areas. Expect frost inland and Saturday gusts around 25 mph in the South Bay. Choose late-morning outdoor starts, and bring warm layers for lights after dark.",
+  "generated_at": "2026-12-18T17:22:34-08:00",
+  "weekend_label": "December 19-20",
+  "weather_summary": "Saturday looks mostly dry and mild around Sunnyvale, San Jose and San Mateo, making it the better day for markets, farm visits and lights. Rain and gustier conditions are possible Sunday, arriving first on the Peninsula and farther north, then reaching the South Bay later; timing can vary. Favor indoor Sunday plans or an early market stop, and check organizers before weather-dependent rides.",
   "search_radius_label": "South Bay + select Bay Area",
-  "source_count": 18,
+  "source_count": 20,
   "max_events": 50,
   "anchor": "Sunnyvale",
   "audience": "0-5",
   "events": [
     {
-      "title": "Winter Storytime with Santa",
+      "title": "The Gingerbread Man",
       "score": 99,
       "scoreBreakdown": {
         "distance": 9,
         "toddlerFit": 9,
+        "weatherFit": 8,
+        "cost": 8,
+        "food": 9,
+        "napFit": 7,
+        "strollerLogistics": 9,
+        "parkingTransit": 9,
+        "freshness": 9,
+        "worthDrive": 9
+      },
+      "tags": [
+        "morning",
+        "indoor"
+      ],
+      "cautions": [
+        "needs-ticket"
+      ],
+      "label": "Best first theater outing",
+      "time": "Sat 10 AM or noon; Sun 10 AM, noon or 2 PM",
+      "startDateTime": "2026-12-19T10:00:00-08:00",
+      "endDateTime": "2026-12-19T10:55:00-08:00",
+      "place": "Palo Alto Children's Theatre, 1305 Middlefield Rd, Palo Alto",
+      "cost": "$20 per person",
+      "food": "California Avenue cafes or downtown Palo Alto after the show.",
+      "why": "Designed for ages 2–6, with a short, wiggle-friendly performance. Book the earliest available slot for the easiest nap timing.",
+      "sourceName": "City of Palo Alto",
+      "sourceType": "city",
+      "confidence": "high",
+      "eventUrl": "https://www.paloalto.gov/Events-Directory/Community-Services/Playhouse-Series-The-Gingerbread",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Palo%20Alto%20Children's%20Theatre%2C%201305%20Middlefield%20Rd%2C%20Palo%20Alto%2C%20CA"
+    },
+    {
+      "title": "Musical Storytime: The Berenstain Bears Meet Santa Bear",
+      "score": 98,
+      "scoreBreakdown": {
+        "distance": 8,
+        "toddlerFit": 9,
         "weatherFit": 9,
-        "cost": 9,
+        "cost": 8,
         "food": 8,
         "napFit": 9,
         "strollerLogistics": 9,
@@ -28,334 +64,106 @@
         "morning",
         "indoor"
       ],
-      "cautions": [
-        "crowded"
-      ],
-      "label": "Best short toddler holiday outing",
-      "time": "Sat, Dec 12, 10:30 AM–11:00 AM",
-      "startDateTime": "2026-12-12T10:30:00-08:00",
-      "endDateTime": "2026-12-12T11:00:00-08:00",
-      "place": "Cupertino Library, 10800 Torre Ave, Cupertino",
-      "cost": "Free; first 100 families, up to two adults per group",
-      "food": "Cupertino cafes nearby",
-      "why": "Songs, rhymes and a Santa visit fit into half an hour. Bring a mat or blanket for floor seating.",
-      "sourceName": "Santa Clara County Library District",
-      "sourceType": "official organizer, venue or destination listing",
-      "confidence": "high",
-      "eventUrl": "https://sccl.bibliocommons.com/v2/events/6afe8547e4f7a1002c08ec05",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cupertino%20Library%2C%2010800%20Torre%20Ave%2C%20Cupertino%2C%20CA"
-    },
-    {
-      "title": "Tiny Toots: Farmer Arann",
-      "score": 96,
-      "scoreBreakdown": {
-        "distance": 8,
-        "toddlerFit": 9,
-        "weatherFit": 9,
-        "cost": 9,
-        "food": 7,
-        "napFit": 9,
-        "strollerLogistics": 8,
-        "parkingTransit": 8,
-        "freshness": 9,
-        "worthDrive": 9
-      },
-      "tags": [
-        "free",
-        "morning",
-        "indoor"
-      ],
-      "cautions": [
-        "loud"
-      ],
-      "label": "Best toddler concert",
-      "time": "Sat, Dec 12, 11:00 AM–11:45 AM",
-      "startDateTime": "2026-12-12T11:00:00-08:00",
-      "endDateTime": "2026-12-12T11:45:00-08:00",
-      "place": "Milpitas Library, 160 N Main St, Milpitas",
-      "cost": "Free library program",
-      "food": "Main Street Milpitas lunch options",
-      "why": "Live instruments and songs in a 45-minute indoor program; a good fit before lunch and nap.",
-      "sourceName": "Santa Clara County Library District",
-      "sourceType": "official organizer, venue or destination listing",
-      "confidence": "high",
-      "eventUrl": "https://sccl.bibliocommons.com/v2/events/6a68e7d14523092f00332633",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Milpitas%20Library%2C%20160%20N%20Main%20St%2C%20Milpitas%2C%20CA"
-    },
-    {
-      "title": "German Holiday Market",
-      "score": 96,
-      "scoreBreakdown": {
-        "distance": 9,
-        "toddlerFit": 9,
-        "weatherFit": 8,
-        "cost": 9,
-        "food": 9,
-        "napFit": 9,
-        "strollerLogistics": 7,
-        "parkingTransit": 7,
-        "freshness": 9,
-        "worthDrive": 9
-      },
-      "tags": [
-        "free",
-        "morning",
-        "outdoor",
-        "festival",
-        "market",
-        "food",
-        "tasting"
-      ],
-      "cautions": [
-        "crowded",
-        "parking-hard"
-      ],
-      "label": "Best market for food and crafts",
-      "time": "Sat, Dec 12, 11:00 AM–9:00 PM",
-      "startDateTime": "2026-12-12T11:00:00-08:00",
-      "endDateTime": "2026-12-12T21:00:00-08:00",
-      "place": "City Hall Plaza, 500 Castro St, Mountain View",
-      "cost": "Free entry; food and shopping extra",
-      "food": "Pretzels, sausages, gingerbread and stollen",
-      "why": "Arrive at opening for a shorter, warmer daytime loop with snacks and family crafts. Caltrain is a practical alternative to parking.",
-      "sourceName": "German International School of Silicon Valley",
-      "sourceType": "official organizer, venue or destination listing",
-      "confidence": "high",
-      "eventUrl": "https://germanholidaymarket.org/",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=City%20Hall%20Plaza%2C%20500%20Castro%20St%2C%20Mountain%20View%2C%20CA"
-    },
-    {
-      "title": "Signing Santa",
-      "score": 96,
-      "scoreBreakdown": {
-        "distance": 9,
-        "toddlerFit": 9,
-        "weatherFit": 9,
-        "cost": 8,
-        "food": 7,
-        "napFit": 9,
-        "strollerLogistics": 8,
-        "parkingTransit": 9,
-        "freshness": 9,
-        "worthDrive": 9
-      },
-      "tags": [
-        "morning",
-        "indoor"
-      ],
-      "cautions": [
-        "needs-ticket"
-      ],
-      "label": "Best accessible Santa visit",
-      "time": "Sat, Dec 12, 10:00 AM–12:00 PM",
-      "startDateTime": "2026-12-12T10:00:00-08:00",
-      "endDateTime": "2026-12-12T12:00:00-08:00",
-      "place": "Quinlan Community Center, 10185 N Stelling Rd, Cupertino",
-      "cost": "$5 resident, $6 nonresident; preregistration required for all",
-      "food": "Nearby Cupertino cafes",
-      "why": "Designed for Deaf and hard of hearing children and their families; Santa signs and an interpreter is on site. Check for openings first.",
-      "sourceName": "City of Cupertino",
-      "sourceType": "official organizer, venue or destination listing",
-      "confidence": "high",
-      "eventUrl": "https://www.cupertino.gov/Parks-Recreation/Events/Signing-Santa/Signing-Santa-Event",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Quinlan%20Community%20Center%2C%2010185%20N%20Stelling%20Rd%2C%20Cupertino%2C%20CA"
-    },
-    {
-      "title": "The Night Before Christmas",
-      "score": 93,
-      "scoreBreakdown": {
-        "distance": 9,
-        "toddlerFit": 8,
-        "weatherFit": 9,
-        "cost": 6,
-        "food": 9,
-        "napFit": 9,
-        "strollerLogistics": 8,
-        "parkingTransit": 8,
-        "freshness": 9,
-        "worthDrive": 9
-      },
-      "tags": [
-        "morning",
-        "indoor"
-      ],
-      "cautions": [
-        "needs-ticket"
-      ],
-      "label": "Best first theater trip",
-      "time": "Sat, 11:30 AM or 1:30 PM",
-      "startDateTime": "2026-12-12T11:30:00-08:00",
-      "endDateTime": "2026-12-12T14:15:00-08:00",
-      "place": "Mountain View Center for the Performing Arts, 500 Castro St, Mountain View",
-      "cost": "Ticketed; check seat prices and availability",
-      "food": "Castro Street cafes",
-      "why": "A short all-ages play, about 45 minutes. Pick the morning performance to avoid the usual nap window.",
-      "sourceName": "Mountain View Center for the Performing Arts",
-      "sourceType": "official organizer, venue or destination listing",
-      "confidence": "high",
-      "eventUrl": "https://tickets.mvcpa.com/eventperformances.asp?evt=769",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mountain%20View%20Center%20for%20the%20Performing%20Arts%2C%20500%20Castro%20St%2C%20Mountain%20View%2C%20CA"
-    },
-    {
-      "title": "Winter Wonder Market",
-      "score": 93,
-      "scoreBreakdown": {
-        "distance": 8,
-        "toddlerFit": 8,
-        "weatherFit": 9,
-        "cost": 9,
-        "food": 9,
-        "napFit": 9,
-        "strollerLogistics": 6,
-        "parkingTransit": 6,
-        "freshness": 9,
-        "worthDrive": 9
-      },
-      "tags": [
-        "free",
-        "morning",
-        "indoor",
-        "market",
-        "food"
-      ],
-      "cautions": [
-        "crowded",
-        "parking-hard"
-      ],
-      "label": "Best indoor market",
-      "time": "Sat–Sun, 11 AM–6 PM",
-      "startDateTime": "2026-12-12T11:00:00-08:00",
-      "endDateTime": "2026-12-13T18:00:00-08:00",
-      "place": "South Hall, 435 S Market St, San Jose",
-      "cost": "Free entry; concessions and extras cost more",
-      "food": "Indoor concessions; no outside food",
-      "why": "Warm indoor browsing with makers and bakers. Saturday also runs 11 AM–6 PM and is easier for parking; Sunday race closures start before 3 PM.",
-      "sourceName": "San José Made",
-      "sourceType": "official organizer, venue or destination listing",
-      "confidence": "high",
-      "eventUrl": "https://www.sanjosemade.com/pages/winter-wonder-market-2026",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=South%20Hall%2C%20435%20S%20Market%20St%2C%20San%20Jose%2C%20CA"
-    },
-    {
-      "title": "The Hanukkah Miracle Puppet Show",
-      "score": 92,
-      "scoreBreakdown": {
-        "distance": 7,
-        "toddlerFit": 9,
-        "weatherFit": 9,
-        "cost": 9,
-        "food": 7,
-        "napFit": 7,
-        "strollerLogistics": 8,
-        "parkingTransit": 8,
-        "freshness": 9,
-        "worthDrive": 9
-      },
-      "tags": [
-        "free",
-        "indoor",
-        "festival"
-      ],
       "cautions": [],
-      "label": "Best free puppet show",
-      "time": "Sat, Dec 12, 2:00 PM–3:00 PM",
-      "startDateTime": "2026-12-12T14:00:00-08:00",
-      "endDateTime": "2026-12-12T15:00:00-08:00",
-      "place": "Almaden Library, 6445 Camden Ave, San Jose",
-      "cost": "Free library program",
-      "food": "Almaden Valley cafes",
-      "why": "An interactive puppet retelling makes Hanukkah traditions approachable for younger children; choose it if the 2 PM start fits nap.",
-      "sourceName": "San José Public Library",
-      "sourceType": "official organizer, venue or destination listing",
+      "label": "Best free Sunday morning pick",
+      "time": "Sun 11–11:30 AM",
+      "startDateTime": "2026-12-20T11:00:00-08:00",
+      "endDateTime": "2026-12-20T11:30:00-08:00",
+      "place": "Saratoga Library, 13650 Saratoga Ave, Saratoga",
+      "cost": "Free",
+      "food": "Coffee and lunch in Saratoga Village.",
+      "why": "A half-hour musical storytime is a low-commitment holiday outing with enough time to get home for a nap.",
+      "sourceName": "Santa Clara County Library District",
+      "sourceType": "library",
       "confidence": "high",
-      "eventUrl": "https://sjpl.bibliocommons.com/v2/events/6ae13c1129c3d6003332e3d9",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Almaden%20Library%2C%206445%20Camden%20Ave%2C%20San%20Jose%2C%20CA"
+      "eventUrl": "https://sccl.bibliocommons.com/v2/events/6af11f59035faf0033e25148",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Saratoga%20Library%2C%2013650%20Saratoga%20Ave%2C%20Saratoga%2C%20CA"
     },
     {
-      "title": "Sunnyvale Holiday Book Sale",
-      "score": 92,
-      "scoreBreakdown": {
-        "distance": 9,
-        "toddlerFit": 8,
-        "weatherFit": 9,
-        "cost": 9,
-        "food": 8,
-        "napFit": 9,
-        "strollerLogistics": 8,
-        "parkingTransit": 8,
-        "freshness": 7,
-        "worthDrive": 7
-      },
-      "tags": [
-        "free",
-        "morning",
-        "indoor",
-        "market"
-      ],
-      "cautions": [],
-      "label": "Best close-to-home book browse",
-      "time": "Sat, Dec 12, 10:00 AM–3:00 PM",
-      "startDateTime": "2026-12-12T10:00:00-08:00",
-      "endDateTime": "2026-12-12T15:00:00-08:00",
-      "place": "Sunnyvale Main Library, 665 W Olive Ave, Sunnyvale",
-      "cost": "Free to browse; books priced individually",
-      "food": "Downtown Sunnyvale cafes",
-      "why": "Choose a few picture books and leave whenever your child is ready. Sale proceeds support library programs.",
-      "sourceName": "Friends of the Sunnyvale Public Library",
-      "sourceType": "official organizer, venue or destination listing",
-      "confidence": "high",
-      "eventUrl": "https://fotsvl.org/book-sales/",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sunnyvale%20Main%20Library%2C%20665%20W%20Olive%20Ave%2C%20Sunnyvale%2C%20CA"
-    },
-    {
-      "title": "BayLUG Holiday LEGO Show",
-      "score": 92,
-      "scoreBreakdown": {
-        "distance": 8,
-        "toddlerFit": 9,
-        "weatherFit": 9,
-        "cost": 8,
-        "food": 8,
-        "napFit": 9,
-        "strollerLogistics": 7,
-        "parkingTransit": 6,
-        "freshness": 8,
-        "worthDrive": 8
-      },
-      "tags": [
-        "morning",
-        "indoor"
-      ],
-      "cautions": [
-        "crowded",
-        "parking-hard"
-      ],
-      "label": "Best short Sunday exhibit",
-      "time": "Sun, Dec 13, 11:00 AM–3:30 PM",
-      "startDateTime": "2026-12-13T11:00:00-08:00",
-      "endDateTime": "2026-12-13T15:30:00-08:00",
-      "place": "Museum of American Heritage, 351 Homer Ave, Palo Alto",
-      "cost": "$4 per person; museum members free",
-      "food": "Downtown Palo Alto cafes",
-      "why": "A space-themed display is easy to tour in a short visit. Open the same hours Saturday too.",
-      "sourceName": "Museum of American Heritage",
-      "sourceType": "official organizer, venue or destination listing",
-      "confidence": "high",
-      "eventUrl": "https://www.moah.org/moahevents/baylug-holiday-lego-show",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Museum%20of%20American%20Heritage%2C%20351%20Homer%20Ave%2C%20Palo%20Alto%2C%20CA"
-    },
-    {
-      "title": "Photos With Santa at Fremont Library",
-      "score": 92,
+      "title": "My Very First Nutcracker",
+      "score": 97,
       "scoreBreakdown": {
         "distance": 6,
         "toddlerFit": 9,
         "weatherFit": 9,
-        "cost": 9,
-        "food": 7,
+        "cost": 3,
+        "food": 9,
         "napFit": 9,
-        "strollerLogistics": 8,
-        "parkingTransit": 7,
+        "strollerLogistics": 9,
+        "parkingTransit": 5,
+        "freshness": 9,
+        "worthDrive": 9
+      },
+      "tags": [
+        "morning",
+        "indoor"
+      ],
+      "cautions": [
+        "needs-ticket",
+        "parking-hard"
+      ],
+      "label": "Best first ballet",
+      "time": "Sun 11–11:55 AM (approx.)",
+      "startDateTime": "2026-12-20T11:00:00-08:00",
+      "endDateTime": "2026-12-20T11:55:00-08:00",
+      "place": "California Theatre, 345 S First St, San Jose",
+      "cost": "Ticketed; ages 1 and up need a ticket",
+      "food": "SoFA Market and downtown lunch spots nearby.",
+      "why": "A 55-minute first act with live orchestra and no intermission, expressly intended for toddlers and preschoolers. Allow extra time for parking and seating.",
+      "sourceName": "Symphony San Jose",
+      "sourceType": "venue",
+      "confidence": "high",
+      "eventUrl": "https://www.symphonysanjose.org/attend/2026-2027-season/concerts/my-very-first-nutcracker/",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=California%20Theatre%2C%20345%20S%20First%20St%2C%20San%20Jose%2C%20CA"
+    },
+    {
+      "title": "Fratello Marionettes: The North Pole Review",
+      "score": 96,
+      "scoreBreakdown": {
+        "distance": 9,
+        "toddlerFit": 9,
+        "weatherFit": 9,
+        "cost": 8,
+        "food": 8,
+        "napFit": 6,
+        "strollerLogistics": 9,
+        "parkingTransit": 8,
+        "freshness": 9,
+        "worthDrive": 9
+      },
+      "tags": [
+        "free",
+        "indoor"
+      ],
+      "cautions": [
+        "crowded"
+      ],
+      "label": "Best after-nap puppet show",
+      "time": "Sat 3–4 PM",
+      "startDateTime": "2026-12-19T15:00:00-08:00",
+      "endDateTime": "2026-12-19T16:00:00-08:00",
+      "place": "Mountain View Public Library, 585 Franklin St, Mountain View",
+      "cost": "Free",
+      "food": "Castro Street cafes and early dinner nearby.",
+      "why": "Music and marionettes make this all-ages show easy to follow without much dialogue. Aim to arrive early for seating.",
+      "sourceName": "Mountain View Public Library",
+      "sourceType": "library",
+      "confidence": "high",
+      "eventUrl": "https://mountainview.libcal.com/event/17788741",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mountain%20View%20Public%20Library%2C%20585%20Franklin%20St%2C%20Mountain%20View%2C%20CA"
+    },
+    {
+      "title": "Mike Della Penna: Winter Magic Show",
+      "score": 95,
+      "scoreBreakdown": {
+        "distance": 8,
+        "toddlerFit": 9,
+        "weatherFit": 9,
+        "cost": 8,
+        "food": 8,
+        "napFit": 9,
+        "strollerLogistics": 9,
+        "parkingTransit": 8,
         "freshness": 9,
         "worthDrive": 8
       },
@@ -365,75 +173,73 @@
         "indoor"
       ],
       "cautions": [
-        "crowded",
-        "longer-drive"
+        "crowded"
       ],
-      "label": "Best free Santa photo",
-      "time": "Sat, Dec 12, 10:30 AM–12:00 PM",
-      "startDateTime": "2026-12-12T10:30:00-08:00",
-      "endDateTime": "2026-12-12T12:00:00-08:00",
-      "place": "Fremont Main Library, 2400 Stevenson Blvd, Fremont",
-      "cost": "Free; check listing for entry details",
-      "food": "Central Fremont lunch spots",
-      "why": "Bring your own camera and allow time for the line; a better fit if you are already near Fremont.",
-      "sourceName": "Alameda County Library",
-      "sourceType": "official organizer, venue or destination listing",
-      "confidence": "high",
-      "eventUrl": "https://aclibrary.bibliocommons.com/v2/events/6b01e36804009d00338a29d8",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Fremont%20Main%20Library%2C%202400%20Stevenson%20Blvd%2C%20Fremont%2C%20CA"
-    },
-    {
-      "title": "Christmas in the Park",
-      "score": 92,
-      "scoreBreakdown": {
-        "distance": 7,
-        "toddlerFit": 9,
-        "weatherFit": 8,
-        "cost": 9,
-        "food": 9,
-        "napFit": 8,
-        "strollerLogistics": 7,
-        "parkingTransit": 7,
-        "freshness": 8,
-        "worthDrive": 9
-      },
-      "tags": [
-        "free",
-        "outdoor",
-        "festival"
-      ],
-      "cautions": [
-        "crowded",
-        "parking-hard"
-      ],
-      "label": "Best flexible free lights outing",
-      "time": "Sat, Dec 12, 12:00 PM–10:00 PM",
-      "startDateTime": "2026-12-12T12:00:00-08:00",
-      "endDateTime": "2026-12-12T22:00:00-08:00",
-      "place": "Plaza de César Chávez, San Jose",
+      "label": "Best free Saturday show",
+      "time": "Sat 11–11:45 AM",
+      "startDateTime": "2026-12-19T11:00:00-08:00",
+      "endDateTime": "2026-12-19T11:45:00-08:00",
+      "place": "Saratoga Library, 13650 Saratoga Ave, Saratoga",
       "cost": "Free",
-      "food": "Downtown snacks and restaurants",
-      "why": "Animated displays and decorated trees are enjoyable even before dark. A daytime lap is easier with a stroller and early bedtime.",
-      "sourceName": "Visit San Jose",
-      "sourceType": "official organizer, venue or destination listing",
+      "food": "Saratoga Village coffee and lunch.",
+      "why": "A short library show for families; preschoolers are more likely than younger toddlers to follow the tricks.",
+      "sourceName": "Santa Clara County Library District",
+      "sourceType": "library",
       "confidence": "high",
-      "eventUrl": "https://www.sanjose.org/downtown-holiday",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Plaza%20de%20C%C3%A9sar%20Ch%C3%A1vez%2C%20San%20Jose%2C%20CA"
+      "eventUrl": "https://sccl.bibliocommons.com/v2/events/6a9615a569166f088b965900",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Saratoga%20Library%2C%2013650%20Saratoga%20Ave%2C%20Saratoga%2C%20CA"
     },
     {
-      "title": "Sunnyvale Farmers Market",
-      "score": 92,
+      "title": "Brunch with Santa",
+      "score": 94,
       "scoreBreakdown": {
         "distance": 9,
         "toddlerFit": 8,
-        "weatherFit": 8,
-        "cost": 9,
+        "weatherFit": 9,
+        "cost": 4,
+        "food": 9,
+        "napFit": 8,
+        "strollerLogistics": 9,
+        "parkingTransit": 8,
+        "freshness": 9,
+        "worthDrive": 8
+      },
+      "tags": [
+        "morning",
+        "indoor",
+        "food"
+      ],
+      "cautions": [
+        "crowded"
+      ],
+      "label": "Best brunch outing",
+      "time": "Sat and Sun 11 AM–1 PM",
+      "startDateTime": "2026-12-19T11:00:00-08:00",
+      "endDateTime": "2026-12-19T13:00:00-08:00",
+      "place": "ROGER at The Ameswell Hotel, 800 Moffett Blvd, Mountain View",
+      "cost": "Free Santa photos; brunch at menu prices",
+      "food": "Brunch at ROGER; bring your own phone for photos.",
+      "why": "Book an early table or keep the outing to a quick photo. The organizer lists both days.",
+      "sourceName": "ROGER Restaurant",
+      "sourceType": "organizer",
+      "confidence": "high",
+      "eventUrl": "https://www.rogerbarandrestaurant.com/santa-brunch/",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=ROGER%20at%20The%20Ameswell%20Hotel%2C%20800%20Moffett%20Blvd%2C%20Mountain%20View%2C%20CA"
+    },
+    {
+      "title": "Sunnyvale Farmers Market",
+      "score": 93,
+      "scoreBreakdown": {
+        "distance": 9,
+        "toddlerFit": 9,
+        "weatherFit": 9,
+        "cost": 8,
         "food": 9,
         "napFit": 9,
-        "strollerLogistics": 8,
+        "strollerLogistics": 9,
         "parkingTransit": 8,
-        "freshness": 7,
-        "worthDrive": 7
+        "freshness": 5,
+        "worthDrive": 8
       },
       "tags": [
         "free",
@@ -443,70 +249,218 @@
         "food"
       ],
       "cautions": [],
-      "label": "Best local market breakfast",
-      "time": "Sat, Dec 12, 9:00 AM–1:00 PM",
-      "startDateTime": "2026-12-12T09:00:00-08:00",
-      "endDateTime": "2026-12-12T13:00:00-08:00",
+      "label": "Closest breakfast stroll",
+      "time": "Sat 9 AM–1 PM",
+      "startDateTime": "2026-12-19T09:00:00-08:00",
+      "endDateTime": "2026-12-19T13:00:00-08:00",
       "place": "Murphy Ave and Washington Ave, Sunnyvale",
-      "cost": "Free entry; purchases extra",
-      "food": "Baked goods, produce and cafes",
-      "why": "Short stroller loop near home. Go closer to 10 AM to avoid the coldest part of the morning.",
-      "sourceName": "Urban Village Farmers’ Markets",
-      "sourceType": "official organizer, venue or destination listing",
+      "cost": "Free entry; food extra",
+      "food": "Market produce and pastries; downtown Murphy Avenue cafes.",
+      "why": "The easiest drop-in plan from Sunnyvale: pick up breakfast, walk a loop, and leave before crowds or nap time.",
+      "sourceName": "Urban Village Farmers' Market Association",
+      "sourceType": "organizer",
       "confidence": "high",
       "eventUrl": "https://uvfm.org/sunnyvale-saturday",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Murphy%20Ave%20and%20Washington%20Ave%2C%20Sunnyvale%2C%20CA"
     },
     {
-      "title": "Calabazas Family Storytime and Stay & Play",
+      "title": "KeyPoint's Holiday Village",
       "score": 92,
       "scoreBreakdown": {
         "distance": 8,
-        "toddlerFit": 9,
-        "weatherFit": 9,
-        "cost": 9,
-        "food": 7,
-        "napFit": 9,
-        "strollerLogistics": 8,
-        "parkingTransit": 8,
-        "freshness": 7,
-        "worthDrive": 7
-      },
-      "tags": [
-        "free",
-        "morning",
-        "indoor"
-      ],
-      "cautions": [
-        "crowded"
-      ],
-      "label": "Best storytime with toy play",
-      "time": "Sat, Dec 12, 10:30–11:30 AM",
-      "startDateTime": "2026-12-12T10:30:00-08:00",
-      "endDateTime": "2026-12-12T11:30:00-08:00",
-      "place": "Calabazas Branch Library, 1230 S Blaney Ave, San Jose",
-      "cost": "Free; limited capacity",
-      "food": "West San Jose cafes",
-      "why": "Stories and movement followed by toy time give toddlers a steady, free morning before lunch.",
-      "sourceName": "San José Public Library",
-      "sourceType": "official organizer, venue or destination listing",
-      "confidence": "high",
-      "eventUrl": "https://sjpl.bibliocommons.com/v2/events?series=6a9220ab6383850d1b248778",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Calabazas%20Branch%20Library%2C%201230%20S%20Blaney%20Ave%2C%20San%20Jose%2C%20CA"
-    },
-    {
-      "title": "Mountain View Farmers Market at Hope Street",
-      "score": 90,
-      "scoreBreakdown": {
-        "distance": 9,
         "toddlerFit": 8,
         "weatherFit": 8,
         "cost": 9,
         "food": 9,
-        "napFit": 9,
-        "strollerLogistics": 7,
-        "parkingTransit": 6,
+        "napFit": 7,
+        "strollerLogistics": 9,
+        "parkingTransit": 8,
         "freshness": 7,
+        "worthDrive": 8
+      },
+      "tags": [
+        "free",
+        "festival",
+        "market"
+      ],
+      "cautions": [
+        "crowded"
+      ],
+      "label": "Best close-by holiday market",
+      "time": "Sat 1–4 PM",
+      "startDateTime": "2026-12-19T13:00:00-08:00",
+      "endDateTime": "2026-12-19T16:00:00-08:00",
+      "place": "KeyPoint Credit Union, 10815 N Wolfe Rd, Cupertino",
+      "cost": "Free; vendor purchases extra",
+      "food": "Cupertino Village food options nearby.",
+      "why": "Browse local vendors and take a Santa selfie. The organizer lists parking; arrive after nap if 1 PM is too early.",
+      "sourceName": "KeyPoint Credit Union via Eventbrite",
+      "sourceType": "organizer",
+      "confidence": "high",
+      "eventUrl": "https://www.eventbrite.com/e/keypoints-holiday-village-in-cupertino-tickets-2005573260611?aff=ebdssbdestsearch",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=KeyPoint%20Credit%20Union%2C%2010815%20N%20Wolfe%20Rd%2C%20Cupertino%2C%20CA"
+    },
+    {
+      "title": "Polar Play Days",
+      "score": 91,
+      "scoreBreakdown": {
+        "distance": 6,
+        "toddlerFit": 8,
+        "weatherFit": 9,
+        "cost": 4,
+        "food": 9,
+        "napFit": 8,
+        "strollerLogistics": 9,
+        "parkingTransit": 5,
+        "freshness": 9,
+        "worthDrive": 8
+      },
+      "tags": [
+        "morning",
+        "indoor"
+      ],
+      "cautions": [
+        "needs-ticket",
+        "crowded",
+        "parking-hard"
+      ],
+      "label": "Best indoor museum outing",
+      "time": "Sat from 10 AM; Sun from 11 AM",
+      "startDateTime": "2026-12-19T10:00:00-08:00",
+      "endDateTime": null,
+      "place": "The Tech Interactive, 201 S Market St, San Jose",
+      "cost": "Museum admission; some activities cost extra",
+      "food": "Downtown lunch nearby; holiday crowds can add walking time.",
+      "why": "Start at the Cozy Curiosity Corner for books and building. Sock skating is optional, and workshops may suit older siblings better.",
+      "sourceName": "The Tech Interactive",
+      "sourceType": "museum",
+      "confidence": "high",
+      "eventUrl": "https://www.thetech.org/polarplaydays",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=The%20Tech%20Interactive%2C%20201%20S%20Market%20St%2C%20San%20Jose%2C%20CA"
+    },
+    {
+      "title": "Hillview Holiday Celebration with Santa",
+      "score": 90,
+      "scoreBreakdown": {
+        "distance": 6,
+        "toddlerFit": 8,
+        "weatherFit": 9,
+        "cost": 8,
+        "food": 8,
+        "napFit": 7,
+        "strollerLogistics": 9,
+        "parkingTransit": 8,
+        "freshness": 9,
+        "worthDrive": 9
+      },
+      "tags": [
+        "free",
+        "indoor",
+        "festival",
+        "food"
+      ],
+      "cautions": [
+        "crowded"
+      ],
+      "label": "Best free Santa photos and treats",
+      "time": "Sat 3–5:30 PM; Santa photos 4–5 PM",
+      "startDateTime": "2026-12-19T15:00:00-08:00",
+      "endDateTime": "2026-12-19T17:30:00-08:00",
+      "place": "Hillview Branch Library, 1600 Hopkins Dr, San Jose",
+      "cost": "Free",
+      "food": "Cocoa, cider and cookies listed; plan dinner separately.",
+      "why": "An after-nap outing with crafts and a one-hour Santa photo window. Arrive before the photo line forms.",
+      "sourceName": "San Jose Public Library",
+      "sourceType": "library",
+      "confidence": "high",
+      "eventUrl": "https://sjpl.bibliocommons.com/v2/events/6aee2f0afb96d55bb8893742",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Hillview%20Branch%20Library%2C%201600%20Hopkins%20Dr%2C%20San%20Jose%2C%20CA"
+    },
+    {
+      "title": "Heritage Holiday",
+      "score": 89,
+      "scoreBreakdown": {
+        "distance": 6,
+        "toddlerFit": 8,
+        "weatherFit": 8,
+        "cost": 7,
+        "food": 8,
+        "napFit": 8,
+        "strollerLogistics": 8,
+        "parkingTransit": 6,
+        "freshness": 9,
+        "worthDrive": 9
+      },
+      "tags": [
+        "outdoor",
+        "festival",
+        "food"
+      ],
+      "cautions": [
+        "crowded",
+        "needs-ticket"
+      ],
+      "label": "Best heritage festival",
+      "time": "Sat 2–6 PM; Santa 2:30–5 PM",
+      "startDateTime": "2026-12-19T14:00:00-08:00",
+      "endDateTime": "2026-12-19T18:00:00-08:00",
+      "place": "History Park, 635 Phelan Ave, San Jose",
+      "cost": "$5–$10; see organizer for admission details",
+      "food": "Seasonal treats at the event; plan a meal separately.",
+      "why": "Crafts and cultural performances in a walkable historic park. After-nap arrival works without committing to the whole program.",
+      "sourceName": "History San Jose",
+      "sourceType": "museum",
+      "confidence": "high",
+      "eventUrl": "https://historysanjose.org/programs-events/",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=History%20Park%2C%20635%20Phelan%20Ave%2C%20San%20Jose%2C%20CA"
+    },
+    {
+      "title": "Sunday CrafterNoon",
+      "score": 88,
+      "scoreBreakdown": {
+        "distance": 9,
+        "toddlerFit": 6,
+        "weatherFit": 9,
+        "cost": 9,
+        "food": 8,
+        "napFit": 7,
+        "strollerLogistics": 9,
+        "parkingTransit": 8,
+        "freshness": 9,
+        "worthDrive": 8
+      },
+      "tags": [
+        "free",
+        "indoor"
+      ],
+      "cautions": [],
+      "label": "Best relaxed indoor craft",
+      "time": "Sun 2–3:30 PM",
+      "startDateTime": "2026-12-20T14:00:00-08:00",
+      "endDateTime": "2026-12-20T15:30:00-08:00",
+      "place": "Los Altos Library, 13 S San Antonio Rd, Los Altos",
+      "cost": "Free",
+      "food": "Coffee or snacks in downtown Los Altos.",
+      "why": "Free, self-directed crafting; a parent should work alongside younger children. Supplies are provided.",
+      "sourceName": "Santa Clara County Library District",
+      "sourceType": "library",
+      "confidence": "high",
+      "eventUrl": "https://sccl.bibliocommons.com/v2/events/697025281e64afd01e559e3b",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Los%20Altos%20Library%2C%2013%20S%20San%20Antonio%20Rd%2C%20Los%20Altos%2C%20CA"
+    },
+    {
+      "title": "HEAD WEST Marketplace",
+      "score": 87,
+      "scoreBreakdown": {
+        "distance": 4,
+        "toddlerFit": 7,
+        "weatherFit": 8,
+        "cost": 8,
+        "food": 9,
+        "napFit": 9,
+        "strollerLogistics": 8,
+        "parkingTransit": 7,
+        "freshness": 9,
         "worthDrive": 8
       },
       "tags": [
@@ -517,37 +471,37 @@
         "food"
       ],
       "cautions": [
-        "crowded",
-        "parking-hard"
+        "longer-drive",
+        "crowded"
       ],
-      "label": "Best Sunday food stroll",
-      "time": "Sun, Dec 13, 9:00 AM–1:00 PM",
-      "startDateTime": "2026-12-13T09:00:00-08:00",
-      "endDateTime": "2026-12-13T13:00:00-08:00",
-      "place": "Hope Street Lots 4 and 8, 190 Hope St, Mountain View",
+      "label": "Best indie market and food stroll",
+      "time": "Sat 11 AM–4 PM",
+      "startDateTime": "2026-12-19T11:00:00-08:00",
+      "endDateTime": "2026-12-19T16:00:00-08:00",
+      "place": "South B Street between First and Third Ave, San Mateo",
       "cost": "Free entry; purchases extra",
-      "food": "Market vendors and Castro Street cafes",
-      "why": "Use the temporary Hope Street location, not the Caltrain lot. Late morning gives the air time to warm up.",
-      "sourceName": "California Farmers’ Markets Association",
-      "sourceType": "official organizer, venue or destination listing",
+      "food": "Market sweets and downtown bakeries and casual lunch spots.",
+      "why": "Saturday is the better weather window to browse makers and pick up lunch. Keep the route short if sidewalks are busy.",
+      "sourceName": "HEAD WEST Marketplace",
+      "sourceType": "organizer",
       "confidence": "high",
-      "eventUrl": "https://www.cafarmersmkts.com/mv-move-faq",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Hope%20Street%20Lots%204%20and%208%2C%20190%20Hope%20St%2C%20Mountain%20View%2C%20CA"
+      "eventUrl": "https://www.headwestmarketplace.com/southbstreet",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=South%20B%20Street%20between%20First%20and%20Third%20Ave%2C%20San%20Mateo%2C%20CA"
     },
     {
       "title": "Campbell Farmers Market",
-      "score": 89,
+      "score": 86,
       "scoreBreakdown": {
         "distance": 7,
         "toddlerFit": 8,
-        "weatherFit": 8,
-        "cost": 9,
+        "weatherFit": 6,
+        "cost": 8,
         "food": 9,
         "napFit": 9,
-        "strollerLogistics": 8,
-        "parkingTransit": 7,
+        "strollerLogistics": 9,
+        "parkingTransit": 8,
         "freshness": 7,
-        "worthDrive": 7
+        "worthDrive": 8
       },
       "tags": [
         "free",
@@ -557,187 +511,32 @@
         "food"
       ],
       "cautions": [],
-      "label": "Best Campbell breakfast outing",
-      "time": "Sun, Dec 13, 9:00 AM–1:00 PM",
-      "startDateTime": "2026-12-13T09:00:00-08:00",
-      "endDateTime": "2026-12-13T13:00:00-08:00",
-      "place": "East Campbell Ave and North First St, Campbell",
-      "cost": "Free entry; purchases extra",
-      "food": "Market stalls and nearby cafes",
-      "why": "A short, flexible outdoor stop. Late morning is more comfortable after the cold advisory ends.",
-      "sourceName": "Urban Village Farmers’ Markets",
-      "sourceType": "official organizer, venue or destination listing",
+      "label": "Best Sunday breakfast market",
+      "time": "Sun 9 AM–1 PM",
+      "startDateTime": "2026-12-20T09:00:00-08:00",
+      "endDateTime": "2026-12-20T13:00:00-08:00",
+      "place": "E Campbell Ave and N First St, Campbell",
+      "cost": "Free entry; food extra",
+      "food": "Market snacks and downtown Campbell cafes.",
+      "why": "Shop early before possible afternoon rain, with no commitment if the weather turns.",
+      "sourceName": "Urban Village Farmers' Market Association",
+      "sourceType": "organizer",
       "confidence": "high",
       "eventUrl": "https://uvfm.org/campbell-sundays",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=East%20Campbell%20Ave%20and%20North%20First%20St%2C%20Campbell%2C%20CA"
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=E%20Campbell%20Ave%20and%20N%20First%20St%2C%20Campbell%2C%20CA"
     },
     {
-      "title": "Holidays at Filoli by Day",
-      "score": 87,
-      "scoreBreakdown": {
-        "distance": 6,
-        "toddlerFit": 9,
-        "weatherFit": 7,
-        "cost": 4,
-        "food": 8,
-        "napFit": 9,
-        "strollerLogistics": 8,
-        "parkingTransit": 8,
-        "freshness": 9,
-        "worthDrive": 9
-      },
-      "tags": [
-        "morning",
-        "indoor",
-        "outdoor",
-        "food"
-      ],
-      "cautions": [
-        "needs-ticket",
-        "longer-drive"
-      ],
-      "label": "Best holiday garden splurge",
-      "time": "Sun, Dec 13, 10:00 AM–3:30 PM",
-      "startDateTime": "2026-12-13T10:00:00-08:00",
-      "endDateTime": "2026-12-13T15:30:00-08:00",
-      "place": "Filoli, 86 Cañada Rd, Woodside",
-      "cost": "Timed admission; check date and pricing",
-      "food": "Quail Cafe and seasonal chalets",
-      "why": "Daylight is a better fit than evening lights for toddlers. Visit the decorated house and Thistlewyck, then leave before the afternoon chill.",
-      "sourceName": "Filoli",
-      "sourceType": "official organizer, venue or destination listing",
-      "confidence": "high",
-      "eventUrl": "https://filoli.org/holidays/",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Filoli%2C%2086%20Ca%C3%B1ada%20Rd%2C%20Woodside%2C%20CA"
-    },
-    {
-      "title": "Fairy Winterland",
-      "score": 84,
+      "title": "Old-Fashioned Christmas at Patterson House",
+      "score": 85,
       "scoreBreakdown": {
         "distance": 4,
-        "toddlerFit": 9,
-        "weatherFit": 9,
-        "cost": 6,
-        "food": 7,
-        "napFit": 6,
-        "strollerLogistics": 8,
-        "parkingTransit": 7,
-        "freshness": 9,
-        "worthDrive": 9
-      },
-      "tags": [
-        "outdoor",
-        "festival"
-      ],
-      "cautions": [
-        "needs-ticket",
-        "longer-drive",
-        "crowded"
-      ],
-      "label": "Best destination for young children",
-      "time": "Sun, Dec 13, 12:00 PM–7:00 PM",
-      "startDateTime": "2026-12-13T12:00:00-08:00",
-      "endDateTime": "2026-12-13T19:00:00-08:00",
-      "place": "Children’s Fairyland, 699 Bellevue Ave, Oakland",
-      "cost": "Special-event admission; check tickets",
-      "food": "Pack snacks or plan lunch near Lake Merritt",
-      "why": "A storybook park with seasonal programming makes the longer drive worthwhile for little kids. Go at opening for a warmer visit; also open Saturday.",
-      "sourceName": "Children’s Fairyland",
-      "sourceType": "official organizer, venue or destination listing",
-      "confidence": "high",
-      "eventUrl": "https://fairyland.org/winter-fun/",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Children%E2%80%99s%20Fairyland%2C%20699%20Bellevue%20Ave%2C%20Oakland%2C%20CA"
-    },
-    {
-      "title": "Fantasy of Lights Walk-Through",
-      "score": 83,
-      "scoreBreakdown": {
-        "distance": 7,
         "toddlerFit": 8,
-        "weatherFit": 8,
-        "cost": 6,
-        "food": 9,
-        "napFit": 5,
-        "strollerLogistics": 7,
-        "parkingTransit": 7,
-        "freshness": 9,
-        "worthDrive": 9
-      },
-      "tags": [
-        "outdoor",
-        "festival",
-        "food"
-      ],
-      "cautions": [
-        "needs-ticket",
-        "crowded",
-        "late"
-      ],
-      "label": "Best stroller light walk",
-      "time": "Sun, Dec 13, 4:00 PM–9:00 PM",
-      "startDateTime": "2026-12-13T16:00:00-08:00",
-      "endDateTime": "2026-12-13T21:00:00-08:00",
-      "place": "Vasona Lake County Park entrance, 333 Blossom Hill Rd, Los Gatos",
-      "cost": "$25 ages 13+, $10 ages 4–12; younger children need a free ticket",
-      "food": "Food trucks and hot cocoa",
-      "why": "Book the first slot for a one-mile, one-way walk. Park at 121 Albright Way for the shuttle. Also runs Saturday.",
-      "sourceName": "Santa Clara County Parks",
-      "sourceType": "official organizer, venue or destination listing",
-      "confidence": "high",
-      "eventUrl": "https://santaclaracountyparks.ticketspice.com/fantasy-of-lights-2026-walk-thru",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Vasona%20Lake%20County%20Park%20entrance%2C%20333%20Blossom%20Hill%20Rd%2C%20Los%20Gatos%2C%20CA"
-    },
-    {
-      "title": "Kids Reindeer Dash",
-      "score": 83,
-      "scoreBreakdown": {
-        "distance": 7,
-        "toddlerFit": 8,
-        "weatherFit": 8,
+        "weatherFit": 7,
         "cost": 7,
         "food": 8,
-        "napFit": 6,
-        "strollerLogistics": 7,
-        "parkingTransit": 5,
-        "freshness": 9,
-        "worthDrive": 8
-      },
-      "tags": [
-        "outdoor",
-        "festival",
-        "food"
-      ],
-      "cautions": [
-        "needs-ticket",
-        "crowded",
-        "parking-hard"
-      ],
-      "label": "Best short race for active preschoolers",
-      "time": "Sun, 4:30 PM start; end not posted",
-      "startDateTime": "2026-12-13T16:30:00-08:00",
-      "endDateTime": null,
-      "place": "W Santa Clara St at Almaden Ave, San Jose",
-      "cost": "Registration required; ages 2–7",
-      "food": "Milk and cookies for participants",
-      "why": "A short children’s race after the 5K. Check staging and downtown road closures before traveling.",
-      "sourceName": "Visit San Jose",
-      "sourceType": "official organizer, venue or destination listing",
-      "confidence": "high",
-      "eventUrl": "https://www.sanjose.org/events/silicon-valley-santa-run",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=W%20Santa%20Clara%20St%20at%20Almaden%20Ave%2C%20San%20Jose%2C%20CA"
-    },
-    {
-      "title": "Patterson House Old-Fashioned Christmas",
-      "score": 81,
-      "scoreBreakdown": {
-        "distance": 6,
-        "toddlerFit": 7,
-        "weatherFit": 8,
-        "cost": 7,
-        "food": 4,
-        "napFit": 9,
-        "strollerLogistics": 7,
-        "parkingTransit": 8,
+        "napFit": 8,
+        "strollerLogistics": 8,
+        "parkingTransit": 7,
         "freshness": 9,
         "worthDrive": 8
       },
@@ -748,93 +547,358 @@
       ],
       "cautions": [
         "longer-drive",
-        "limited-food"
+        "needs-ticket"
       ],
-      "label": "Best farm and holiday history",
-      "time": "Sun, Dec 13, 11:00 AM–2:30 PM",
-      "startDateTime": "2026-12-13T11:00:00-08:00",
-      "endDateTime": "2026-12-13T14:30:00-08:00",
+      "label": "Best historic farm outing",
+      "time": "Sat and Sun 11 AM–2:30 PM",
+      "startDateTime": "2026-12-19T11:00:00-08:00",
+      "endDateTime": "2026-12-19T14:30:00-08:00",
       "place": "Ardenwood Historic Farm, 34600 Ardenwood Blvd, Fremont",
-      "cost": "Farm admission applies",
-      "food": "Pack snacks",
-      "why": "See the decorated house and leave time for the farm grounds; a better fit for preschoolers who can handle a guided visit.",
+      "cost": "Farm admission; check district rates",
+      "food": "Pack snacks or stop for lunch in Fremont afterwards.",
+      "why": "Pair the decorated historic house with a brief farm walk. Check house access and stroller arrangements, and favor Saturday for the grounds.",
       "sourceName": "East Bay Regional Park District",
-      "sourceType": "official organizer, venue or destination listing",
+      "sourceType": "parks",
       "confidence": "high",
       "eventUrl": "https://www.ebparks.org/sites/default/files/NP-VC-Ardenwood-Nov2026-flyer-programs.pdf?linkLoc=naturalists",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ardenwood%20Historic%20Farm%2C%2034600%20Ardenwood%20Blvd%2C%20Fremont%2C%20CA"
     },
     {
-      "title": "Holly Jolly Holiday Ice Premier",
-      "score": 79,
+      "title": "Cupertino Symphonic Band Holiday Concert",
+      "score": 84,
       "scoreBreakdown": {
-        "distance": 7,
-        "toddlerFit": 6,
+        "distance": 8,
+        "toddlerFit": 7,
         "weatherFit": 9,
-        "cost": 6,
-        "food": 8,
-        "napFit": 6,
-        "strollerLogistics": 7,
-        "parkingTransit": 6,
+        "cost": 8,
+        "food": 7,
+        "napFit": 9,
+        "strollerLogistics": 9,
+        "parkingTransit": 7,
         "freshness": 9,
         "worthDrive": 8
       },
       "tags": [
-        "indoor"
+        "free",
+        "indoor",
+        "food"
       ],
       "cautions": [
-        "needs-ticket",
         "loud"
       ],
-      "label": "Best skating show for older siblings",
-      "time": "Sun, 2 PM start; end not posted",
-      "startDateTime": "2026-12-13T14:00:00-08:00",
-      "endDateTime": null,
-      "place": "Tech CU Arena, 1500 S 10th St, San Jose",
-      "cost": "Ticketed; check inventory",
-      "food": "Arena concessions or lunch beforehand",
-      "why": "Alysa Liu headlines a holiday ice show. Better for children who like seated shows; read the arena’s infant bag policy.",
-      "sourceName": "Tech CU Arena",
-      "sourceType": "official organizer, venue or destination listing",
+      "label": "Best free live music",
+      "time": "Sun 3–4 PM",
+      "startDateTime": "2026-12-20T15:00:00-08:00",
+      "endDateTime": "2026-12-20T16:00:00-08:00",
+      "place": "Quinlan Community Center, 10185 N Stelling Rd, Cupertino",
+      "cost": "Free; optional canned-food donation",
+      "food": "Refreshments listed; Cupertino cafes nearby.",
+      "why": "An indoor post-nap concert. Sit near the aisle so a toddler can take a break if the band is loud.",
+      "sourceName": "Cupertino Symphonic Band via Eventbrite",
+      "sourceType": "organizer",
       "confidence": "high",
-      "eventUrl": "https://www.techcuarena.com/events/detail/holly-jolly-holiday-ice-premier-featuring-alyssa-liu",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tech%20CU%20Arena%2C%201500%20S%2010th%20St%2C%20San%20Jose%2C%20CA"
+      "eventUrl": "https://www.eventbrite.com/e/holiday-concert-free-admission-tickets-2004991494533?aff=ebdssbcitybrowse",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Quinlan%20Community%20Center%2C%2010185%20N%20Stelling%20Rd%2C%20Cupertino%2C%20CA"
     },
     {
-      "title": "Symphony San Jose Holiday Spectacular",
-      "score": 79,
+      "title": "Christmas in the Park",
+      "score": 83,
       "scoreBreakdown": {
-        "distance": 7,
-        "toddlerFit": 6,
-        "weatherFit": 9,
-        "cost": 6,
+        "distance": 6,
+        "toddlerFit": 8,
+        "weatherFit": 7,
+        "cost": 8,
         "food": 8,
         "napFit": 6,
-        "strollerLogistics": 7,
+        "strollerLogistics": 8,
         "parkingTransit": 6,
         "freshness": 9,
         "worthDrive": 8
       },
       "tags": [
-        "indoor"
+        "free",
+        "outdoor",
+        "festival"
+      ],
+      "cautions": [
+        "crowded",
+        "parking-hard"
+      ],
+      "label": "Best free lights and displays",
+      "time": "Sat and Sun noon–10 PM",
+      "startDateTime": "2026-12-19T12:00:00-08:00",
+      "endDateTime": "2026-12-19T22:00:00-08:00",
+      "place": "Plaza de Cesar Chavez, 1 Paseo de San Antonio, San Jose",
+      "cost": "Free",
+      "food": "Downtown cafes and nearby Winter Wonderland food vendors.",
+      "why": "Visit in daylight for a shorter stroller loop, or go at dusk for the lights. Saturday is the better outdoor bet.",
+      "sourceName": "Visit San Jose",
+      "sourceType": "tourism",
+      "confidence": "high",
+      "eventUrl": "https://www.sanjose.org/downtown-holiday",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Plaza%20de%20Cesar%20Chavez%2C%201%20Paseo%20de%20San%20Antonio%2C%20San%20Jose%2C%20CA"
+    },
+    {
+      "title": "Winter Wonderland San Jose",
+      "score": 82,
+      "scoreBreakdown": {
+        "distance": 6,
+        "toddlerFit": 8,
+        "weatherFit": 6,
+        "cost": 4,
+        "food": 8,
+        "napFit": 7,
+        "strollerLogistics": 8,
+        "parkingTransit": 6,
+        "freshness": 8,
+        "worthDrive": 7
+      },
+      "tags": [
+        "outdoor",
+        "festival",
+        "food"
+      ],
+      "cautions": [
+        "crowded",
+        "parking-hard",
+        "late"
+      ],
+      "label": "Best carousel and food-truck stop",
+      "time": "Sat and Sun noon–11 PM",
+      "startDateTime": "2026-12-19T12:00:00-08:00",
+      "endDateTime": "2026-12-19T23:00:00-08:00",
+      "place": "Paseo de San Antonio at Market St, San Jose",
+      "cost": "Free entry; rides and food extra",
+      "food": "Food trucks and s'mores listed by organizer.",
+      "why": "Pick one ride or snack rather than the whole midway. Check ride height rules and weather updates.",
+      "sourceName": "Winter Wonderland San Jose",
+      "sourceType": "organizer",
+      "confidence": "high",
+      "eventUrl": "https://www.winterwonderlandsj.com/",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Paseo%20de%20San%20Antonio%20at%20Market%20St%2C%20San%20Jose%2C%20CA"
+    },
+    {
+      "title": "Fairy Winterland",
+      "score": 81,
+      "scoreBreakdown": {
+        "distance": 3,
+        "toddlerFit": 9,
+        "weatherFit": 7,
+        "cost": 4,
+        "food": 8,
+        "napFit": 6,
+        "strollerLogistics": 8,
+        "parkingTransit": 4,
+        "freshness": 8,
+        "worthDrive": 9
+      },
+      "tags": [
+        "outdoor",
+        "festival"
+      ],
+      "cautions": [
+        "longer-drive",
+        "needs-ticket",
+        "crowded"
+      ],
+      "label": "Best special trip for toddlers",
+      "time": "Sat and Sun noon–7 PM",
+      "startDateTime": "2026-12-19T12:00:00-08:00",
+      "endDateTime": "2026-12-19T19:00:00-08:00",
+      "place": "Children's Fairyland, 699 Bellevue Ave, Oakland",
+      "cost": "Ticketed; verify member terms and availability",
+      "food": "Lake Merritt and Grand Avenue lunch spots.",
+      "why": "A storybook park built for little kids. Saturday offers the better outdoor window; allow for parking and travel time.",
+      "sourceName": "Children's Fairyland",
+      "sourceType": "venue",
+      "confidence": "high",
+      "eventUrl": "https://fairyland.org/winter-fun/",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Children's%20Fairyland%2C%20699%20Bellevue%20Ave%2C%20Oakland%2C%20CA"
+    },
+    {
+      "title": "Glider Discovery",
+      "score": 80,
+      "scoreBreakdown": {
+        "distance": 5,
+        "toddlerFit": 7,
+        "weatherFit": 6,
+        "cost": 6,
+        "food": 7,
+        "napFit": 8,
+        "strollerLogistics": 7,
+        "parkingTransit": 7,
+        "freshness": 8,
+        "worthDrive": 7
+      },
+      "tags": [
+        "morning",
+        "outdoor"
       ],
       "cautions": [
         "needs-ticket",
-        "loud"
+        "loose-plan"
       ],
-      "label": "Best holiday sing-along for older siblings",
-      "time": "Sun, Dec 13, 2:30 PM; end not posted",
-      "startDateTime": "2026-12-13T14:30:00-08:00",
-      "endDateTime": null,
-      "place": "California Theatre, 345 S First St, San Jose",
-      "cost": "Ticketed; check age policies and seat availability",
-      "food": "Downtown San Jose restaurants",
-      "why": "Choirs, dance and audience sing-alongs offer a festive matinee for children who enjoy a seated concert.",
-      "sourceName": "Symphony San Jose",
-      "sourceType": "official organizer, venue or destination listing",
+      "label": "Best airplane outing",
+      "time": "Sun 11 AM–noon",
+      "startDateTime": "2026-12-20T11:00:00-08:00",
+      "endDateTime": "2026-12-20T12:00:00-08:00",
+      "place": "Hiller Aviation Museum, 601 Skyway Rd, San Carlos",
+      "cost": "Included with museum admission",
+      "food": "Lunch in downtown San Carlos after the museum.",
+      "why": "Watch gliders outside if weather allows, then explore aircraft inside. The activity is better suited to older preschoolers with help.",
+      "sourceName": "Hiller Aviation Museum",
+      "sourceType": "museum",
       "confidence": "high",
-      "eventUrl": "https://www.symphonysanjose.org/attend/2026-2027-season/concerts/holiday-spectacular/",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=California%20Theatre%2C%20345%20S%20First%20St%2C%20San%20Jose%2C%20CA"
+      "eventUrl": "https://www.hiller.org/event/glider-discovery/2026-12-20/",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Hiller%20Aviation%20Museum%2C%20601%20Skyway%20Rd%2C%20San%20Carlos%2C%20CA"
+    },
+    {
+      "title": "Gilroy Library Winter Wonderland",
+      "score": 79,
+      "scoreBreakdown": {
+        "distance": 3,
+        "toddlerFit": 8,
+        "weatherFit": 9,
+        "cost": 8,
+        "food": 8,
+        "napFit": 8,
+        "strollerLogistics": 9,
+        "parkingTransit": 7,
+        "freshness": 8,
+        "worthDrive": 8
+      },
+      "tags": [
+        "free",
+        "indoor"
+      ],
+      "cautions": [
+        "longer-drive"
+      ],
+      "label": "Best calmer Santa visit",
+      "time": "Sun 1:30–3:30 PM; Santa segment from 2:30 PM",
+      "startDateTime": "2026-12-20T13:30:00-08:00",
+      "endDateTime": "2026-12-20T15:30:00-08:00",
+      "place": "Gilroy Library, 350 W Sixth St, Gilroy",
+      "cost": "Free",
+      "food": "Downtown Gilroy cafes; bring a snack for the drive.",
+      "why": "A calmer indoor program with sensory activities first, then crafts, reading and Santa photos. Worth the drive mainly for families seeking that format.",
+      "sourceName": "Santa Clara County Library District",
+      "sourceType": "library",
+      "confidence": "high",
+      "eventUrl": "https://sccl.bibliocommons.com/v2/events/6b063fe1df15b4003a441448",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gilroy%20Library%2C%20350%20W%20Sixth%20St%2C%20Gilroy%2C%20CA"
+    },
+    {
+      "title": "Ainsley House Holiday Evening Open House",
+      "score": 77,
+      "scoreBreakdown": {
+        "distance": 7,
+        "toddlerFit": 6,
+        "weatherFit": 9,
+        "cost": 4,
+        "food": 8,
+        "napFit": 6,
+        "strollerLogistics": 7,
+        "parkingTransit": 6,
+        "freshness": 9,
+        "worthDrive": 7
+      },
+      "tags": [
+        "indoor",
+        "food"
+      ],
+      "cautions": [
+        "late",
+        "needs-ticket"
+      ],
+      "label": "Best short evening house tour",
+      "time": "Sun 5:30–8 PM",
+      "startDateTime": "2026-12-20T17:30:00-08:00",
+      "endDateTime": "2026-12-20T20:00:00-08:00",
+      "place": "Ainsley House, 300 Grant St, Campbell",
+      "cost": "$15 adults; ages 17 and under free",
+      "food": "Light refreshments; downtown Campbell dinner nearby.",
+      "why": "See decorated rooms on a short visit before bedtime. Reserve ahead and ask the museum about stroller access.",
+      "sourceName": "Campbell Museums",
+      "sourceType": "museum",
+      "confidence": "high",
+      "eventUrl": "https://www.campbellmuseums.com/event-details/holiday-evening-open-house-december-20-5-30pm-8pm",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ainsley%20House%2C%20300%20Grant%20St%2C%20Campbell%2C%20CA"
+    },
+    {
+      "title": "Wildcat Railroad Holiday Night Train and Carousel",
+      "score": 76,
+      "scoreBreakdown": {
+        "distance": 7,
+        "toddlerFit": 8,
+        "weatherFit": 6,
+        "cost": 5,
+        "food": 7,
+        "napFit": 4,
+        "strollerLogistics": 8,
+        "parkingTransit": 8,
+        "freshness": 9,
+        "worthDrive": 7
+      },
+      "tags": [
+        "outdoor",
+        "festival"
+      ],
+      "cautions": [
+        "late",
+        "needs-ticket",
+        "loose-plan"
+      ],
+      "label": "Best short holiday train ride",
+      "time": "Sat and Sun 6–9 PM, weather permitting",
+      "startDateTime": "2026-12-19T18:00:00-08:00",
+      "endDateTime": "2026-12-19T21:00:00-08:00",
+      "place": "Oak Meadow Park, 233 Blossom Hill Rd, Los Gatos",
+      "cost": "Paid onsite; see railroad for fares",
+      "food": "Eat in Los Gatos ahead of time.",
+      "why": "An early ride after dinner works better than a late arrival. This train does not run through Fantasy of Lights; Sunday rain may affect service.",
+      "sourceName": "Billy Jones Wildcat Railroad",
+      "sourceType": "organizer",
+      "confidence": "high",
+      "eventUrl": "https://www.bjwrr.org/calendar",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Oak%20Meadow%20Park%2C%20233%20Blossom%20Hill%20Rd%2C%20Los%20Gatos%2C%20CA"
+    },
+    {
+      "title": "San Jose Holiday Lights",
+      "score": 75,
+      "scoreBreakdown": {
+        "distance": 6,
+        "toddlerFit": 8,
+        "weatherFit": 8,
+        "cost": 4,
+        "food": 8,
+        "napFit": 3,
+        "strollerLogistics": 8,
+        "parkingTransit": 7,
+        "freshness": 9,
+        "worthDrive": 7
+      },
+      "tags": [
+        "outdoor",
+        "festival"
+      ],
+      "cautions": [
+        "late",
+        "needs-ticket"
+      ],
+      "label": "Best ticketed walk-through lights",
+      "time": "Sat and Sun 4:30–10:30 PM",
+      "startDateTime": "2026-12-19T16:30:00-08:00",
+      "endDateTime": "2026-12-19T22:30:00-08:00",
+      "place": "Discovery Meadow, 330 W San Carlos St, San Jose",
+      "cost": "Weekend: $29 general, $23 ages 4–12 and 65+, ages 3 and under free",
+      "food": "Hot cocoa and cider at the Holiday Lounge.",
+      "why": "Outdoor illuminated art on a walk-through route; choose an early Saturday slot for the best weather and a shorter evening.",
+      "sourceName": "San Jose Holiday Lights",
+      "sourceType": "organizer",
+      "confidence": "high",
+      "eventUrl": "https://www.sjhl.us/tickets",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Discovery%20Meadow%2C%20330%20W%20San%20Carlos%20St%2C%20San%20Jose%2C%20CA"
     }
   ]
 }
